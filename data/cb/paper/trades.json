@@ -131,5 +131,17 @@
   "signal_date": "2026-11-17",
   "fill_price": 121.77,
   "shares": 830
+ },
+ {
+  "date": "2026-11-30",
+  "action": "sell",
+  "code": "123080",
+  "name": "海波转债",
+  "reason": "强赎/摘牌(2026-12-02)",
+  "signal_date": "2026-11-27",
+  "fill_price": 119.9,
+  "shares": 830,
+  "amount": 99367.72,
+  "pnl": -341.78
  }
 ]

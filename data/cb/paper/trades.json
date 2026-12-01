@@ -143,5 +143,16 @@
   "shares": 830,
   "amount": 99367.72,
   "pnl": -341.78
+ },
+ {
+  "date": "2026-12-01",
+  "action": "buy",
+  "code": "123189",
+  "name": "晓鸣转债",
+  "amount": 99740.74,
+  "reason": "溢价5日+4pp",
+  "signal_date": "2026-11-30",
+  "fill_price": 126.065,
+  "shares": 790
  }
 ]

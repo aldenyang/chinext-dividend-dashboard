@@ -82,7 +82,15 @@
    "peak": 127.511
   }
  },
- "pending": [],
- "last_date": "2026-12-03",
+ "pending": [
+  {
+   "action": "sell",
+   "code": "123138",
+   "name": "丝路转债",
+   "reason": "脉冲止盈: 峰值+11%后回撤6%",
+   "signal_date": "2026-12-04"
+  }
+ ],
+ "last_date": "2026-12-04",
  "started": "2026-10-27"
 }

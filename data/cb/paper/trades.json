@@ -154,5 +154,17 @@
   "signal_date": "2026-11-30",
   "fill_price": 126.065,
   "shares": 790
+ },
+ {
+  "date": "2026-12-07",
+  "action": "sell",
+  "code": "123138",
+  "name": "丝路转债",
+  "reason": "脉冲止盈: 峰值+11%后回撤6%",
+  "signal_date": "2026-12-04",
+  "fill_price": 126.408,
+  "shares": 830,
+  "amount": 104761.26,
+  "pnl": 3540.56
  }
 ]

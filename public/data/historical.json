@@ -24928,5 +24928,11 @@
     "chinextClose": 2301.07,
     "dividendClose": 5499.92,
     "ratio": 0.418382
+  },
+  {
+    "date": "2026-12-08",
+    "chinextClose": 2332.64,
+    "dividendClose": 5517.73,
+    "ratio": 0.422754
   }
 ]

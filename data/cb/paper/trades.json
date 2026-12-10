@@ -180,25 +180,25 @@
   "pnl": 3285.94
  },
  {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "action": "buy",
   "code": "123138",
   "name": "丝路转债",
-  "amount": 103269.29,
+  "amount": 103195.36,
   "reason": "溢价5日+17pp",
   "signal_date": "2026-12-08",
-  "fill_price": 127.302,
-  "shares": 810
+  "fill_price": 128.801,
+  "shares": 800
  },
  {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "action": "buy",
   "code": "113698",
   "name": "凯众转债",
-  "amount": 103003.27,
+  "amount": 103495.26,
   "reason": "溢价5日+14pp",
   "signal_date": "2026-12-08",
-  "fill_price": 137.132,
+  "fill_price": 137.787,
   "shares": 750
  }
 ]

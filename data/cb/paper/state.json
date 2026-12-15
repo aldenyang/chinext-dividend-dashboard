@@ -39,10 +39,19 @@
    "shares": 750,
    "cost_avg": 137.9936805,
    "entry_date": "2026-12-10",
-   "peak": 137.787
+   "peak": 137.874
   }
  },
- "pending": [],
- "last_date": "2026-12-14",
+ "pending": [
+  {
+   "action": "buy",
+   "code": "118016",
+   "name": "京源转债",
+   "amount": 94361.85,
+   "reason": "溢价5日+6pp",
+   "signal_date": "2026-12-15"
+  }
+ ],
+ "last_date": "2026-12-15",
  "started": "2026-10-27"
 }

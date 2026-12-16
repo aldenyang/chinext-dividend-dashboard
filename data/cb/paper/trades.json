@@ -260,5 +260,16 @@
   "shares": 760,
   "amount": 93965.08,
   "pnl": -5863.0
+ },
+ {
+  "date": "2026-12-16",
+  "action": "buy",
+  "code": "118016",
+  "name": "京源转债",
+  "amount": 93906.8,
+  "reason": "溢价5日+6pp",
+  "signal_date": "2026-12-15",
+  "fill_price": 132.065,
+  "shares": 710
  }
 ]

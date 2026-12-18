@@ -50,7 +50,16 @@
    "peak": 132.23
   }
  },
- "pending": [],
- "last_date": "2026-12-17",
+ "pending": [
+  {
+   "action": "buy",
+   "code": "113695",
+   "name": "华辰转债",
+   "amount": 94475.61,
+   "reason": "溢价5日+4pp",
+   "signal_date": "2026-12-18"
+  }
+ ],
+ "last_date": "2026-12-18",
  "started": "2026-10-27"
 }

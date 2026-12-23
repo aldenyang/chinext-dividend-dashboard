@@ -282,5 +282,16 @@
   "signal_date": "2026-12-18",
   "fill_price": 131.579,
   "shares": 710
+ },
+ {
+  "date": "2026-12-23",
+  "action": "buy",
+  "code": "113701",
+  "name": "祥和转债",
+  "amount": 93533.49,
+  "reason": "溢价5日+6pp",
+  "signal_date": "2026-12-22",
+  "fill_price": 131.54,
+  "shares": 710
  }
 ]
